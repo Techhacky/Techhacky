@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:111827,100:1E293B&height=190&section=header&text=Abhith%20%7C%20Python%20Backend%20%26%20AI%20Engineer&fontSize=32&fontColor=F8FAFC&fontAlignY=38&desc=Building%20Scalable%20Distributed%20Systems%20%E2%80%A2%20Transitioning%20into%20AI%20Engineering&descSize=15&descAlignY=58&descColor=94A3B8" width="100%" alt="Profile Header" />
+<img src="./assets/header.svg" width="100%" alt="Abhith — Python Backend & AI Engineer" />
 
 <!-- Dynamic Typing Animation -->
 <a href="https://github.com/Techhacky">
@@ -122,7 +122,7 @@ Bridging backend engineering rigor with modern applied AI systems:
 
 <br />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Techhacky&bg_color=0D1117&color=94A3B8&line=38BDF8&point=F8FAFC&area=true&area_color=1E3A8A&hide_border=false&custom_title=Contribution%20Activity" alt="GitHub Contribution Graph" />
+<img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Techhacky&theme=github_dark" alt="GitHub Contribution Graph" />
 
 </div>
 
